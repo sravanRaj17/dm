@@ -1,0 +1,13 @@
+@relation market_basket
+
+@attribute Milk {Yes,No}
+@attribute Bread {Yes,No}
+@attribute Butter {Yes,No}
+@attribute Beer {Yes,No}
+
+@data
+Yes,Yes,No,No
+Yes,Yes,Yes,Yes
+No,Yes,Yes,Yes
+Yes,Yes,Yes,No
+Yes,No,Yes,Yes
